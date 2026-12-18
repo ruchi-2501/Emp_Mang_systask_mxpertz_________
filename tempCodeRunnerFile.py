@@ -1,0 +1,8 @@
+# MySQL database connection
+def get_connection():
+    return mysql.connector.connect(
+        host="localhost",
+        user="root",
+        password="Root@123",
+        database="EmployeeDB"
+    )
